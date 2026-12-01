@@ -1,0 +1,14 @@
+CPU:
+Intel(R) Core(TM) Ultra 7 155H
+NumberOfCores: 16
+
+RAM:
+TotalPhysicalMemory: 16722653184
+
+Storage:
+ADATA LEGEND 710 SSD
+512110190592
+
+OS:
+Microsoft Windows 11 Home Single Language
+10.0.26200 Build 26200
