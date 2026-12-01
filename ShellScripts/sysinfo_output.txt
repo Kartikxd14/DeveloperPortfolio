@@ -1,0 +1,15 @@
+================================
+Name: Kartik
+Roll No: YOUR_ROLLNO
+Date: Tue Dec  1 22:24:18 IST 2026
+================================
+CPU Information
+
+CPU Cores:
+22
+
+Memory Information
+
+Top 3 CPU Processes
+
+Report generated successfully
