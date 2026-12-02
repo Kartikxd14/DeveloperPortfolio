@@ -1,27 +1,27 @@
 #!/bin/bash
 
-# Author: Kartik
+# Author: Kartik Kumar
 
 echo "================================"
-echo "Name: Kartik"
-echo "Roll No: YOUR_ROLLNO"
+echo "Name: Kartik Kumar"
+echo "Roll No: 2601010312"
 echo "Date: $(date)"
 echo "================================"
 
+echo
 echo "CPU Information"
 lscpu | grep "Model name"
 
 echo
-echo "CPU Cores:"
-nproc
+echo "CPU Cores: $(nproc)"
 
 echo
 echo "Memory Information"
-free -h
+free -h | awk '/Mem:/ {print "Total RAM: "$2"\nUsed RAM: "$3}'
 
 echo
 echo "Top 3 CPU Processes"
-ps -eo pid,comm,%cpu --sort=-%cpu | head -4
+ps aux --sort=-%cpu | head -4
 
 echo
 echo "Report generated successfully"
